@@ -33,7 +33,7 @@ Check the likelihood that two faces belong to the same person. You will get a co
 
    Download the Server Docker Image from the following link:
    
-   [Download the On-premise Server Installer](https://drive.google.com/file/d/15V-ziyGud6zI6pwcI7NsE_dTPi2sUzQa/view?usp=sharing)
+   [Download the On-premise Server Installer](https://drive.google.com/file/d/1g2nvIr7XPTW0D9oehX0TguuYuztiNjvf/view)
 
 2. **Install the On-premise Docker Server:**
 
